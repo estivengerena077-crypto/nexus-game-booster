@@ -17,7 +17,7 @@ jobs:
 
       - name: Descomprimir proyecto
         run: |
-          unzip -o NEXUS_GAME_BOOSTER_5.0_CORREGIDO.zip
+          unzip -o NEXUS_GAME_BOOSTER_5.0_FINAL.zip
 
       - name: Configurar Java 17
         uses: actions/setup-java@v4
